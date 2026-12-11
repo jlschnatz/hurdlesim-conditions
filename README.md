@@ -1,5 +1,7 @@
 # Empirically Informed Simulation Conditions
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25091055.svg)](https://doi.org/10.5281/zenodo.25091055)
+
 ## Goal
 
 Derive the simulation conditions (sample size $N$, number of nodes $p$, network density $\delta$, proportion of positive edges $\pi^+$) and the edge weight model of the data-generating mechanism from the psychological networks reanalysed by Huth et al. (2025).
@@ -32,6 +34,9 @@ The pipeline writes its results to `data/out/`:
 - `weight-model.json`: the fitted edge weight model
 - `dgm-defaults.csv`: the default parameters of the data-generating mechanism
 
+## Citation
+
+To cite this repository, use the Zenodo record ([doi:10.5281/zenodo.25091055](https://doi.org/10.5281/zenodo.25091055)) or the metadata in [`CITATION.cff`](CITATION.cff).
 
 ## Literature
 
