@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+title: "hurdlesim-conditions: Empirically informed simulation conditions for hurdle graphical models"
+abstract: >-
+  A targets pipeline that derives the simulation conditions (sample size,
+  number of nodes, network density, proportion of positive edges) and the
+  edge weight model of the data-generating mechanism from the psychological
+  networks reanalysed by Huth et al. (2025).
+authors:
+  - family-names: Schnatz
+    given-names: Jan Luca
+    orcid: "https://orcid.org/0009-0004-3079-2317"
+    affiliation: "Goethe-Universität Frankfurt"
+repository-code: "https://github.com/jlschnatz/hurdlesim-conditions"
+license: MIT
+version: 1.0.0
+date-released: "2026-12-11"
+keywords:
+  - simulation study
+  - psychological networks
+  - hurdle graphical models
+references:
+  - type: article
+    title: "Statistical evidence in psychological networks"
+    authors:
+      - family-names: Huth
+        given-names: Karoline B. S.
+      - family-names: Haslbeck
+        given-names: Jonas M. B.
+      - family-names: Keetelaar
+        given-names: Sara
+      - family-names: van Holst
+        given-names: Ruth J.
+      - family-names: Marsman
+        given-names: Maarten
+    journal: "Nature Human Behaviour"
+    year: 2025
+    doi: "10.1038/s41562-025-02314-2"
